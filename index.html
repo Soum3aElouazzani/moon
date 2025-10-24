@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>moon mini-ball</title>
+    
+    <style>
+        /* CSS to center the game and set a dark background */
+        body { 
+            margin: 0; 
+            background-color: #000; /* Space background */
+            display: flex; 
+            justify-content: center; /* Center horizontally */
+            align-items: center; /* Center vertically */
+            min-height: 100vh; /* Full viewport height */
+            font-family: sans-serif;
+        }
+        
+        /* The canvas is the game screen */
+        #gameCanvas { 
+            border: 2px solid #fff; /* White border for definition */
+            background-color: #000; /* Black canvas background */
+            display: block; /* Important for alignment */
+        }
+    </style>
+</head>
+<body>
+
+    <canvas id="gameCanvas" width="800" height="600"></canvas>
+    
+    <script src="game.js"></script>
+
+</body>
+</html>
